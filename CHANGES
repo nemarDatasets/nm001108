@@ -1,0 +1,9 @@
+1.0.2 2026-12-04
+  - normalized SourceDatasets DOI to bare identifier.
+  - added README citation section.
+  - added conditional licence and ethics status section.
+  - added factual at-a-glance summary.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
+1.0.1 2026-12-04
+  - Converted PsPM-DoxMem2 (79 healthy participants, 237 sessions, 54.48 hours of 1000 Hz EMG + ECG + SCR + respiration) from PsPM WDQ/Cogent MATLAB archives into BIDS-EMG under CC-BY-4.0 with KEK-ZH 2014-0669 / Swissmedic 2015DR1136.

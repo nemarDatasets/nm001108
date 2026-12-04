@@ -1,0 +1,35 @@
+{
+  "Name": "PsPM-DoxMem2: Pupil, SCR, ECG, EMG and respiration measurement in a classical pavlovian discriminant delay fear conditioning task, reminder under doxycycline/placebo, retention and re-learning",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Dominik R. Bach",
+    "Monika Näf",
+    "Markus Deutschmann",
+    "Shiva K. Tyagarajan",
+    "Boris B. Quednow"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.2",
+  "EthicsApprovals": [
+    "The study was conducted in accord with the Declaration of Helsinki and approved by the governmental research ethics committee (Kantonale Ethikkomission Zurich, KEK-ZH 2014-0669) and the Swiss Agency for Therapeutic Products (Swissmedic, 2015DR1136). All participants gave written informed consent using a form approved by the ethics committee."
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/3441715",
+    "https://doi.org/10.1523/jneurosci.1285-19.2019"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/3441715",
+      "DOI": "10.5281/zenodo.3441715"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

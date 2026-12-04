@@ -1,0 +1,28 @@
+{
+  "onset": {
+    "Description": "CS onset marker time from recording start",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Instantaneous event marker duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Conditioned stimulus, shock (US), and startle probe (ST) combination"
+  },
+  "trial_index": {
+    "Description": "1-based trial index"
+  },
+  "block_number": {
+    "Description": "Experiment block index"
+  },
+  "cs_type": {
+    "Description": "1=CS-, 2=CS+ reminded on day 2, 3=CS+ not reminded on day 2"
+  },
+  "us_presence": {
+    "Description": "0=no US, 1=electric shock US (500 ms)"
+  },
+  "st_presence": {
+    "Description": "0=no ST, 1=auditory startle probe (50 ms)"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "age": {
+    "Description": "Participant age",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Biological sex",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "group_day2_drug": {
+    "Description": "Pharmacological group on Day 2 reminder session (placebo vs 200 mg doxycycline)"
+  }
+}

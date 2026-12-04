@@ -1,0 +1,6 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+EMG	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	Partial NaN dropout (26000/604791 samples zero-filled)
+ECG	ECG	V	0.0	500.0	ElectroCardioGram	1000.0	good	Partial NaN dropout (26000/604791 samples zero-filled)
+SCR	MISC	uS	0.0	500.0	Miscellaneous	1000.0	good	Partial NaN dropout (26000/604791 samples zero-filled)
+RESP	MISC	V	0.0	500.0	Miscellaneous	1000.0	good	Partial NaN dropout (26000/604791 samples zero-filled)
+SOUND	MISC	V	0.0	500.0	Miscellaneous	1000.0	good	Partial NaN dropout (26000/604791 samples zero-filled)

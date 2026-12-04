@@ -1,0 +1,23 @@
+{
+  "TaskName": "acquisition",
+  "Manufacturer": "Coulbourn Instruments / DATAQ Instruments",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 614.087,
+  "RecordingType": "continuous",
+  "EMGReference": "Bipolar differential",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Orbicularis oculi right eye startle eyeblink EMG (two 4 mm Ag/AgCl cup electrodes, 10 mm below lower eyelid and external canthus) + limb ECG + palmar SCR + thoracic respiration belt + acoustic startle output.",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 1,
+  "MiscChannelCount": 3,
+  "TriggerChannelCount": 0,
+  "HardwareFilters": "n/a",
+  "ManufacturersModelName": "Coulbourn V75-11 / V71-23 / DATAQ DI-149",
+  "TaskDescription": "Three-session Pavlovian discriminant delay fear conditioning (Day 1 acquisition, Day 8 reminder under doxycycline/placebo, Day 15 retention/extinction with acoustic startle probes + re-learning).",
+  "InstitutionName": "University of Zurich"
+}
