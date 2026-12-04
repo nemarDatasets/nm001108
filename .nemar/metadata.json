@@ -1,0 +1,102 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Dominik R. Bach": {
+      "orcid": "0000-0003-3717-2036",
+      "affiliations": [
+        {
+          "name": "University of Zurich, Zurich, Switzerland"
+        }
+      ]
+    },
+    "Monika Näf": {},
+    "Markus Deutschmann": {},
+    "Shiva K. Tyagarajan": {
+      "orcid": "0000-0003-0074-1805",
+      "affiliations": [
+        {
+          "name": "University of Zurich, Zurich, Switzerland"
+        }
+      ]
+    },
+    "Boris B. Quednow": {
+      "orcid": "0000-0001-7933-2865",
+      "affiliations": [
+        {
+          "name": "University of Zurich, Zurich, Switzerland"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.3441715",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1523/jneurosci.1285-19.2019",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001108",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001108",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "PsPM-DoxMem2: Pupil, SCR, ECG, EMG and respiration measurement in a classical pavlovian discriminant delay fear conditioning task, reminder under doxycycline/placebo, retention and re-learning",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "2.75 GB (239 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "This dataset contains continuous physiological recordings from 79 healthy participants in a three-session Pavlovian discriminant delay fear conditioning study. Recordings include startle-eyeblink EMG, ECG, skin conductance, respiration and acoustic startle sound channels. Day 1 covers acquisition, Day 8 a threat memory reminder under doxycycline or placebo, and Day 15 retention and re-learning. It is a BIDS conversion of the original Zenodo release.",
+  "methods_description": "Orbicularis oculi startle-eyeblink EMG, limb ECG (Lead II), palmar skin conductance, thoracic respiration and acoustic startle sound channels were recorded continuously at 1000 Hz across three sessions. Participants received 200 mg doxycycline or placebo at the Day 8 reminder session. Source MATLAB PsPM WDQ/Cogent files were converted to BIDS-EMG (BDF format).",
+  "keywords": [
+    {
+      "term": "fear conditioning"
+    },
+    {
+      "term": "doxycycline"
+    },
+    {
+      "term": "memory reconsolidation"
+    },
+    {
+      "term": "skin conductance response"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+    },
+    {
+      "term": "startle reflex"
+    }
+  ],
+  "source_hash": "79fef6f277aa72e809a11f51f8c4b120a4b0be5b6cb27d91a6aa5217974e1661"
+}
