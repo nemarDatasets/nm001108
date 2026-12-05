@@ -11,12 +11,12 @@ Source MATLAB PsPM WDQ/Cogent files were converted to BIDS-EMG (`*.bdf` at 1000 
 
 ## Citation and contact
 
-Dominik R. Bach, Monika Näf, Markus Deutschmann, Shiva K. Tyagarajan, Boris B. Quednow. "PsPM-DoxMem2: Pupil, SCR, ECG, EMG and respiration measurement in a classical pavlovian discriminant delay fear conditioning task, reminder under doxycycline/placebo, retention and re-learning". https://zenodo.org/records/3441715. This deposit is a signal-identical BIDS conversion of that release.
+Dominik R. Bach, Monika Näf, Markus Deutschmann, Shiva K. Tyagarajan, Boris B. Quednow. "PsPM-DoxMem2: Pupil, SCR, ECG, EMG and respiration measurement in a classical pavlovian discriminant delay fear conditioning task, reminder under doxycycline/placebo, retention and re-learning". https://zenodo.org/records/3460921. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
 - Bach DR, Naef M, Deutschmann M, Tyagarajan SK, Quednow BB (2019). Journal of Neuroscience 39(42):8408-8417. https://doi.org/10.1523/jneurosci.1285-19.2019
-- Zenodo: https://zenodo.org/records/3441715 (DOI: https://doi.org/10.5281/zenodo.3441715)
+- Zenodo: https://zenodo.org/records/3460921 (DOI: https://doi.org/10.5281/zenodo.3460921)
 
 ## Licence and ethics status (2026-12-04)
 
@@ -26,3 +26,7 @@ Dominik R. Bach, Monika Näf, Markus Deutschmann, Shiva K. Tyagarajan, Boris B. 
 ## At a glance
 
 - 79 participant(s); 3 session(s); task(s): acquisition, reminder, retentionrelearning (conversion is signal-identical; details in Conversion above).
+
+## Exact source version
+
+Converted from Zenodo record 3460921, version 1.0.1 (DOI 10.5281/zenodo.3460921, https://zenodo.org/records/3460921). The all-versions (concept) DOI 10.5281/zenodo.3441715 is listed here only as a pointer to the other releases; the data in this deposit come from version 1.0.1.
