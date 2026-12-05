@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "PsPM-DoxMem2: Pupil, SCR, ECG, EMG and respiration measurement in a classical pavlovian discriminant delay fear conditioning task, reminder under doxycycline/placebo, retention and re-learning",
+  "description": "Multimodal psychophysiological recordings from 79 healthy participants undergoing Pavlovian discriminant delay fear conditioning, a Day 8 pharmacological threat-memory reminder under doxycycline or placebo, and Day 15 retention and re-learning. Data include startle-eyeblink EMG, ECG, skin conductance, respiration and acoustic startle sound channels recorded across three sessions. This is a BIDS conversion of the original Zenodo release.",
+  "methods_description": "Continuous 1000 Hz recordings of orbicularis oculi EMG, limb ECG (Lead II), palmar skin conductance, thoracic respiration and startle sound channels were collected over three sessions. The design comprised fear conditioning, a Day 8 reminder with 200 mg doxycycline versus placebo, and Day 15 retention and re-learning. Source PsPM WDQ/Cogent MATLAB files were converted to BDF format.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Dominik R. Bach": {
       "orcid": "0000-0003-3717-2036",
@@ -29,6 +34,31 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "fear conditioning"
+    },
+    {
+      "term": "skin conductance response"
+    },
+    {
+      "term": "doxycycline"
+    },
+    {
+      "term": "memory reconsolidation"
+    },
+    {
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+    },
+    {
+      "term": "psychophysiology"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.3441715",
@@ -49,16 +79,18 @@
       "identifier": "https://nemar.org/dataset/nm001108",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.3460921",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
-  "title": "PsPM-DoxMem2: Pupil, SCR, ECG, EMG and respiration measurement in a classical pavlovian discriminant delay fear conditioning task, reminder under doxycycline/placebo, retention and re-learning",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
     "2.75 GB (239 files)"
   ],
@@ -67,36 +99,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "This dataset contains continuous physiological recordings from 79 healthy participants in a three-session Pavlovian discriminant delay fear conditioning study. Recordings include startle-eyeblink EMG, ECG, skin conductance, respiration and acoustic startle sound channels. Day 1 covers acquisition, Day 8 a threat memory reminder under doxycycline or placebo, and Day 15 retention and re-learning. It is a BIDS conversion of the original Zenodo release.",
-  "methods_description": "Orbicularis oculi startle-eyeblink EMG, limb ECG (Lead II), palmar skin conductance, thoracic respiration and acoustic startle sound channels were recorded continuously at 1000 Hz across three sessions. Participants received 200 mg doxycycline or placebo at the Day 8 reminder session. Source MATLAB PsPM WDQ/Cogent files were converted to BIDS-EMG (BDF format).",
-  "keywords": [
-    {
-      "term": "fear conditioning"
-    },
-    {
-      "term": "doxycycline"
-    },
-    {
-      "term": "memory reconsolidation"
-    },
-    {
-      "term": "skin conductance response"
-    },
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "Electrocardiography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
-    },
-    {
-      "term": "startle reflex"
-    }
-  ],
-  "source_hash": "79fef6f277aa72e809a11f51f8c4b120a4b0be5b6cb27d91a6aa5217974e1661"
+  "source_hash": "5dbff53fe1c961145d673b9947473b848f2d93eba324b0cabb08e4b0fbb5db01"
 }
