@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PsPM-DoxMem2: Pupil, SCR, ECG, EMG and respiration measurement in a classical pavlovian discriminant delay fear conditioning task, reminder under doxycycline/placebo, retention and re-learning",
-  "description": "Multimodal psychophysiological recordings from 79 healthy participants undergoing Pavlovian discriminant delay fear conditioning, a Day 8 pharmacological threat-memory reminder under doxycycline or placebo, and Day 15 retention and re-learning. Data include startle-eyeblink EMG, ECG, skin conductance, respiration and acoustic startle sound channels recorded across three sessions. This is a BIDS conversion of the original Zenodo release.",
-  "methods_description": "Continuous 1000 Hz recordings of orbicularis oculi EMG, limb ECG (Lead II), palmar skin conductance, thoracic respiration and startle sound channels were collected over three sessions. The design comprised fear conditioning, a Day 8 reminder with 200 mg doxycycline versus placebo, and Day 15 retention and re-learning. Source PsPM WDQ/Cogent MATLAB files were converted to BDF format.",
+  "description": "Multimodal psychophysiological recordings from 79 healthy participants undergoing Pavlovian discriminant delay fear conditioning across three sessions. Day 8 included a pharmacological reminder with 200 mg doxycycline versus placebo, and Day 15 tested retention and re-learning. Data include startle-eyeblink EMG, ECG, skin conductance, respiration and acoustic startle sound channels, converted to BIDS from the original PsPM release.",
+  "methods_description": "Continuous 1000 Hz recordings of orbicularis oculi startle-eyeblink EMG, limb ECG (Lead II), palmar skin conductance, thoracic respiration and the acoustic startle sound channel across three sessions (acquisition, reminder under doxycycline or placebo, retention/re-learning). Source MATLAB PsPM WDQ/Cogent files were converted to BIDS-EMG in BDF format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,19 +36,13 @@
   },
   "keywords": [
     {
-      "term": "EMG"
-    },
-    {
       "term": "fear conditioning"
     },
     {
+      "term": "EMG"
+    },
+    {
       "term": "skin conductance response"
-    },
-    {
-      "term": "doxycycline"
-    },
-    {
-      "term": "memory reconsolidation"
     },
     {
       "term": "Electrocardiography",
@@ -56,7 +50,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
     },
     {
-      "term": "psychophysiology"
+      "term": "Doxycycline",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004318"
+    },
+    {
+      "term": "memory reconsolidation"
+    },
+    {
+      "term": "startle reflex"
     }
   ],
   "related_identifiers": [
@@ -102,5 +104,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5dbff53fe1c961145d673b9947473b848f2d93eba324b0cabb08e4b0fbb5db01"
+  "source_hash": "4ac6d83e181a85900396c8f3a5cfaa0cafb93ddef44327cb349539e4ccea9e16"
 }
